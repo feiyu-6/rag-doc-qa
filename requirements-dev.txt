@@ -1,0 +1,6 @@
+-r requirements.txt
+
+pytest>=7.4,<9.0
+pytest-cov>=4.1,<7.0
+# FastAPI TestClient 依赖
+httpx>=0.25,<1.0

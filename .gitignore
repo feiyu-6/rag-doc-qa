@@ -1,0 +1,31 @@
+# 环境变量与密钥
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# 运行期数据（上传文档、向量库、评估产物）
+data/uploads/
+data/chroma/
+eval/report.json
+*.sqlite3
+
+# 前端 / 编辑器 / 系统
+.streamlit/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
