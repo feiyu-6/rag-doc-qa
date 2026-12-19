@@ -4,9 +4,7 @@
 
 > 默认通过任意 OpenAI-compatible Chat Completions 接口调用外部大模型，不部署本地 LLM；embedding 默认使用本地轻量 ONNX 模型 `all-MiniLM-L6-v2`（384 维），不产生 embedding API 费用。
 
-[![CI](https://github.com/<your-name>/rag-doc-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/<your-name>/rag-doc-qa/actions/workflows/ci.yml)
-
-> 徽章链接中的 `<your-name>` 请在发布到 GitHub 后替换为实际仓库地址。
+[![CI](https://github.com/feiyu-6/rag-doc-qa/actions/workflows/ci.yml/badge.svg)](https://github.com/feiyu-6/rag-doc-qa/actions/workflows/ci.yml)
 
 ## 功能特性
 
